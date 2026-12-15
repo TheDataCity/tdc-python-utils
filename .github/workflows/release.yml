@@ -22,7 +22,7 @@ jobs:
         python-version: 3.13
 
     - name: Setup uv
-      uses: astral-sh/setup-uv@v10.3.3
+      uses: astral-sh/setup-uv@v10.4.2
       
     - name: Setup environment
       run: uv sync --frozen
@@ -53,7 +53,7 @@ jobs:
 
     - name: Commit and push
       if: steps.lint.outcome == 'success'
-      uses: stefanzweifel/git-auto-commit-action@v7.2.1
+      uses: stefanzweifel/git-auto-commit-action@v7.3.0
       with:
         commit_message: "style(auto): ruff formatting"
         file_pattern: "src/*.py"
